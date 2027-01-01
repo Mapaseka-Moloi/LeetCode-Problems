@@ -1,0 +1,8 @@
+{
+  "antigravity.editor.suggestions.enabled": false,
+  "antigravity.editor.tabToJump": false,
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  }
+}
